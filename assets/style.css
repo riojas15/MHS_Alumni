@@ -36,9 +36,20 @@ a {
   padding: 40px 0;
 }
 .site-header {
-  background: var(--navy);
-  color: white;
-  padding: 18px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  height: 80px;
+
+  /* Full-width header background image with dark overlay for text readability */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("tiger-stripes.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
 }
 .header-inner {
   display: flex;
