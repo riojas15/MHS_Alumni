@@ -8,6 +8,7 @@
   --danger: #a33a3a;
 }
 * {
+  /* Make sure padding and border inuded in width & height of all elements.  */
   box-sizing: border-box;
 }
 body {
@@ -296,7 +297,7 @@ table.directory td.empty {
   border-left: 4px solid var(--gold);
 }
 footer {
-  padding: 35px 0;
+  padding: 12px 20px;
   color: var(--muted);
   border-top: 1px solid var(--line);
 }
