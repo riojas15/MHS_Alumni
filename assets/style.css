@@ -43,14 +43,11 @@ a {
   padding: 0 1.5rem;
   height: 120px;
 
-  /* Full-width header background image with dark overlay for text readability */
-  background-image:
-    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url("tiger-stripes2.png");
+  /* Full-width header background image */
+  background-image: url("tiger-stripes2.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  color: #ffffff;
 }
 .header-inner {
   display: flex;
@@ -302,9 +299,7 @@ table.directory td.empty {
   text-align: right;
   font-size: 0.8rem;
   width: 100%;
-  background-image:
-    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url("tiger-stripes2.png");
+  background-image: url("tiger-stripes2.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
