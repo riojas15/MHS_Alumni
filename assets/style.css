@@ -64,6 +64,8 @@ a {
 .site-header h1 {
   margin: 0;
   font-family: Georgia, serif;
+  color: red;
+  text-shadow: 2px 2px 4px #000000;
 }
 .site-header nav {
   display: flex;
@@ -75,11 +77,13 @@ a {
   text-transform: uppercase;
   letter-spacing: 0.12em;
   font-size: 0.75rem;
-  opacity: 0.75;
+  text-shadow: 1px 1px 0px #ffffff;
+  opacity: 1;
 }
 .tagline {
   margin: 0.15rem 0 0;
   color: #dfe8f2;
+  text-shadow: 1px 1px 0px #000000;
 }
 .hero {
   padding: 72px 0;
