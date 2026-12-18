@@ -130,7 +130,7 @@ a {
   cursor: pointer;
 }
 .button-outline {
-  background: transparent;
+  background: #627083;
   color: inherit;
   border: 1px solid currentColor;
 }
